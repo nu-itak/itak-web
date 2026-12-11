@@ -198,7 +198,7 @@ h2 { font-size: clamp(42px, 5vw, 68px); line-height: 1; letter-spacing: -3.5px; 
 .project-grid { max-width: 760px; margin-inline: auto; display: grid; grid-template-columns: 1fr; gap: 14px; }
 .project-card { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--navy); }
 .project-image { height: 260px; position: relative; overflow: hidden; background: linear-gradient(145deg, #14243b, #09111e); }
-.project-image.fpv { height: auto; aspect-ratio: 16 / 9; }
+.project-image.fpv { height: auto; aspect-ratio: 4 / 3; }
 .project-image.fpv img {
   width: 100%;
   height: 100%;
