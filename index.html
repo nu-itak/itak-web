@@ -1,141 +1,260 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>İTAK | İleri Teknoloji Araçları Kulübü</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="İTAK — İleri Teknoloji Araçları Kulübü" />
+    <title>İTAK | İleri Teknoloji Araçları Kulübü</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Ana navigasyon">
+        <a class="brand" href="#top" aria-label="İTAK ana sayfa">
+          <img class="brand-logo" src="assets/itak-logo.jpeg" alt="İTAK İleri Teknoloji Araçları Kulübü" />
+          <span class="brand-text"><strong>İTAK</strong><small>İLERİ TEKNOLOJİ ARAÇLARI KULÜBÜ</small></span>
+        </a>
+        <button class="menu-button" type="button" aria-label="Menüyü aç" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#hakkimizda">Hakkımızda</a>
+          <a href="#faaliyetler">Faaliyetler</a>
+          <a href="#teknofest">TEKNOFEST</a>
+          <a href="#projeler">Projeler</a>
+          <a href="#iletisim" class="nav-cta">Kulübe Katıl <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
 
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Segoe UI',sans-serif;
-scroll-behavior:smooth;
-}
+    <main id="top">
+      <section class="hero">
+        <canvas id="networkCanvas" aria-hidden="true"></canvas>
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> İSTANBUL NIŞANTAŞI ÜNİVERSİTESİ</p>
+            <h1>Geleceğin<br />teknolojilerini<br /><em>tasarlayan öğrenciler.</em></h1>
+            <p class="hero-lead">Havacılık, insansız sistemler, yapay zeka ve ileri teknoloji alanlarında birlikte üretiyoruz.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#iletisim">Kulübe Katıl <span>↗</span></a>
+              <a class="button button-secondary" href="#projeler">Projelerimiz <span>↓</span></a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="İHA ve drone illüstrasyonu">
+            <div class="radar-ring ring-one"></div>
+            <div class="radar-ring ring-two"></div>
+            <div class="radar-ring ring-three"></div>
+            <div class="plane">
+              <div class="plane-body"></div>
+              <div class="plane-wing left"></div>
+              <div class="plane-wing right"></div>
+              <div class="plane-tail"></div>
+            </div>
+            <div class="drone">
+              <div class="drone-core"></div>
+              <div class="drone-arm arm-a"></div><div class="drone-arm arm-b"></div>
+              <div class="drone-arm arm-c"></div><div class="drone-arm arm-d"></div>
+              <span class="rotor r1"></span><span class="rotor r2"></span><span class="rotor r3"></span><span class="rotor r4"></span>
+            </div>
+            <div class="telemetry t1"><span>ALT</span><strong>420 M</strong></div>
+            <div class="telemetry t2"><span>SYS</span><strong>ONLINE</strong></div>
+          </div>
+        </div>
+      </section>
 
-body{
-background:#020617;
-color:white;
-}
+      <section class="about section" id="hakkimizda">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">HAKKIMIZDA</p>
+              <h2>Öğren. Tasarla. <em>Geliştir.</em></h2>
+            </div>
+            <p class="heading-note">Bir öğrenci kulübü değil,<br />teknoloji üretim topluluğu.</p>
+          </div>
+          <div class="about-grid">
+            <p class="about-lead">İTAK, İstanbul Nişantaşı Üniversitesi bünyesinde faaliyet gösteren, havacılık, insansız sistemler, yapay zeka ve ileri teknoloji alanlarında proje geliştiren öğrenci kulübüdür.</p>
+            <article class="vision-card">
+              <span>01</span>
+              <h3>Misyon</h3>
+              <p>Öğrencilere uygulamalı teknoloji ve mühendislik deneyimi kazandırmak.</p>
+            </article>
+            <article class="vision-card">
+              <span>02</span>
+              <h3>Vizyon</h3>
+              <p>Türkiye'nin gelecekteki mühendislerini yetiştirmek.</p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-nav{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-padding:20px 50px;
-background:rgba(2,6,23,.95);
-backdrop-filter:blur(10px);
-display
-section{
-padding:100px 10%;
-}
+      <section class="activities section" id="faaliyetler">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">FAALİYETLERİMİZ</p>
+              <h2>Birden fazla alan,<br /><em>tek bir vizyon.</em></h2>
+            </div>
+          </div>
+          <div class="activity-grid">
+            <article><span>01</span><div class="activity-icon">IHA</div><h3>İHA Sistemleri</h3><p>İnsansız hava araçlarının tasarımı ve geliştirme süreçleri.</p></article>
+            <article><span>02</span><div class="activity-icon">FPV</div><h3>FPV Teknolojileri</h3><p>Yarış ve görev odaklı FPV uçuş sistemleri.</p></article>
+            <article><span>03</span><div class="activity-icon">AUT</div><h3>Otonom Araçlar</h3><p>Kara araçları, sensörler ve otonom karar mekanizmaları.</p></article>
+            <article><span>04</span><div class="activity-icon">AI</div><h3>Yapay Zeka</h3><p>Görüntü işleme, veri analizi ve akıllı sistemler.</p></article>
+            <article><span>05</span><div class="activity-icon">EDU</div><h3>Teknik Eğitimler</h3><p>Atölyeler, seminerler ve uygulamalı takım eğitimleri.</p></article>
+            <article><span>06</span><div class="activity-icon">TRP</div><h3>Teknik Geziler</h3><p>Şirket, Ar-Ge merkezi ve üretim tesisi ziyaretleri.</p></article>
+          </div>
+        </div>
+      </section>
 
-.section-title{
-text-align:center;
-font-size:42px;
-margin-bottom:50px;
-color:#38bdf8;
-}
+      <section class="teknofest section" id="teknofest">
+        <div class="container">
+          <div class="tekno-head">
+            <div>
+              <p class="section-kicker">TEKNOFEST</p>
+              <h2>TEKNOFEST<br /><em>Takımlarımız</em></h2>
+            </div>
+            <div class="tekno-stats">
+              <div><strong>4+</strong><span>Aktif takım</span></div>
+              <div><strong>∞</strong><span>Üretim hedefi</span></div>
+            </div>
+          </div>
+          <div class="team-grid">
+            <article><span>01</span><div class="team-glyph">IHA</div><h3>İHA Takımı</h3><p>Katı kanatlı insansız hava araçları</p><a href="#iletisim">Takımı incele ↗</a></article>
+            <article><span>02</span><div class="team-glyph">RKT</div><h3>Roket Takımı</h3><p>Mekanik tasarım ve uçuş sistemleri</p><a href="#iletisim">Takımı incele ↗</a></article>
+            <article><span>03</span><div class="team-glyph">AUT</div><h3>Otonom Araç Takımı</h3><p>Algılama ve bağımsız hareket</p><a href="#iletisim">Takımı incele ↗</a></article>
+            <article><span>04</span><div class="team-glyph">AI</div><h3>Yapay Zeka Takımı</h3><p>Bilgisayarlı görü ve veri analizi</p><a href="#iletisim">Takımı incele ↗</a></article>
+          </div>
+          <div class="achievement-strip">
+            <div><span>Katıldığımız yarışmalar</span><strong>TEKNOFEST</strong></div>
+            <div><span>Aldığımız dereceler</span><strong>Çalışma sürüyor</strong></div>
+            <div><span>Hedeflerimiz</span><strong>Milli teknoloji ekosistemi</strong></div>
+          </div>
+        </div>
+      </section>
 
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
-}
+      <section class="projects section" id="projeler">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">PROJE ARŞİVİ</p>
+              <h2>Üretilenler.<br /><em>Geliştirilenler.</em></h2>
+            </div>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-image fpv"><div class="mini-drone">◈</div></div>
+              <div class="project-meta"><span>HAVACILIK</span><h3>FPV Drone</h3><p>Yarış ve görev odaklı FPV uçuş platformu.</p></div>
+            </article>
+            <article class="project-card">
+              <div class="project-image rover"><div class="road"></div></div>
+              <div class="project-meta"><span>ROBOTİK</span><h3>Otonom Kara Aracı</h3><p>Harita, sensör ve otonom rota sistemi.</p></div>
+            </article>
+            <article class="project-card">
+              <div class="project-image vision"><div class="scan"></div></div>
+              <div class="project-meta"><span>YAPAY ZEKA</span><h3>Görüntü İşleme</h3><p>Nesne tespiti ve gerçek zamanlı analiz.</p></div>
+            </article>
+            <article class="project-card">
+              <div class="project-image ai"><div class="signal">AI</div></div>
+              <div class="project-meta"><span>YAZILIM</span><h3>AI Destekli Uçuş Kontrolü</h3><p>Karar destekli uçuş istasyonu yazılımı.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-.card{
-background:#0f172a;
-padding:30px;
-border-radius:18px;
-transition:.4s;
-border:1px solid #1e293b;
-}
+      <section class="gallery section" id="galeri">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">GALERİ</p>
+              <h2>Yaparken <em>birlikte.</em></h2>
+            </div>
+            <p class="heading-note">Toplantılar · Workshoplar · Geziler<br />TEKNOFEST · Drone uçuşları</p>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item wide"><span>WORKSHOP</span></div>
+            <div class="gallery-item"><span>TOPLANTI</span></div>
+            <div class="gallery-item"><span>TEKNOLOJİ</span></div>
+            <div class="gallery-item tall"><span>TEKNİK GEZI</span></div>
+            <div class="gallery-item wide"><span>DRONE UÇUŞU</span></div>
+          </div>
+          <p class="gallery-note">Kulüp fotoğraflarınız buraya eklenmeye hazır.</p>
+        </div>
+      </section>
 
-.card:hover{
-transform:translateY(-10px);
-box-shadow:0 0 20px rgba(56,189,248,.2);
-}
+      <section class="board section" id="yonetim">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">YÖNETİM KURULU</p>
+              <h2>Ekibin <em>üretici gücü.</em></h2>
+            </div>
+          </div>
+          <div class="board-grid">
+            <article><div class="person-photo"><span>OB</span></div><h3>Özgür Bayar</h3><p>Kulüp Başkanı</p><a href="#" aria-label="LinkedIn">in</a></article>
+            <article><div class="person-photo"><span>YY</span></div><h3>Başkan Yardımcısı</h3><p>Yönetim Kurulu</p><a href="#" aria-label="LinkedIn">in</a></article>
+            <article><div class="person-photo"><span>TL</span></div><h3>Takım Liderleri</h3><p>Teknik Kadro</p><a href="#" aria-label="LinkedIn">in</a></article>
+            <article><div class="person-photo"><span>TK</span></div><h3>Teknik Ekip</h3><p>Proje Geliştirme</p><a href="#" aria-label="LinkedIn">in</a></article>
+          </div>
+        </div>
+      </section>
 
-.gallery{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:20px;
-}
+      <section class="events section" id="etkinlikler">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">TAKVİM</p>
+              <h2>Yaklaşan <em>etkinlikler.</em></h2>
+            </div>
+          </div>
+          <div class="event-list">
+            <article><time><strong>18</strong><span>ARALIK</span></time><div><p>ATÖLYE</p><h3>Drone Eğitimi</h3></div><span class="event-location">İNU · Laboratuvar</span><a href="#iletisim">↗</a></article>
+            <article><time><strong>24</strong><span>ARALIK</span></time><div><p>EĞİTİM</p><h3>SolidWorks Eğitimi</h3></div><span class="event-location">İNU · Tasarım Salonu</span><a href="#iletisim">↗</a></article>
+            <article><time><strong>08</strong><span>OCAK</span></time><div><p>TOPLANTI</p><h3>TEKNOFEST Tanıtımı</h3></div><span class="event-location">İNU · Konferans Salonu</span><a href="#iletisim">↗</a></article>
+          </div>
+        </div>
+      </section>
 
-.gallery div{
-background:#0f172a;
-height:220px;
-display:flex;
-align-items:center;
-justify-content:center;
-border-radius:15px;
-}
+      <section class="sponsors section">
+        <div class="container">
+          <p class="section-kicker">SPONSORLUK</p>
+          <h2>Geleceği <em>birlikte inşa ediyoruz.</em></h2>
+          <div class="sponsor-grid">
+            <div>BAYKAR</div><div>TUSAŞ</div><div>TEI</div><div>STM</div><div>ASELSAN</div>
+          </div>
+        </div>
+      </section>
 
-footer{
-background:#000814;
-text-align:center;
-padding:30px;
-}
+      <section class="contact section" id="iletisim">
+        <div class="container contact-grid">
+          <div>
+            <p class="section-kicker">İLETİŞİM</p>
+            <h2>Bir sonraki<br /><em>projenize başlayın.</em></h2>
+          </div>
+          <div class="contact-links">
+            <a href="#" target="_blank" rel="noreferrer"><span>Instagram</span><strong>@itak</strong><b>↗</b></a>
+            <a href="#" target="_blank" rel="noreferrer"><span>LinkedIn</span><strong>İTAK Kulübü</strong><b>↗</b></a>
+            <a href="mailto:itak@istanbulnisantasi.edu.tr"><span>E-posta</span><strong>itak@istanbulnisantasi.edu.tr</strong><b>↗</b></a>
+            <a href="#" target="_blank" rel="noreferrer" class="form-link"><span>Üyelik</span><strong>Google Form'a katıl</strong><b>↗</b></a>
+          </div>
+        </div>
+      </section>
+    </main>
 
-</style>
-</head>
-
-<body>
-
-<nav>
-
-<div class="logo-text">İTAK</div>
-
-<ul>
-<li><a href="#hakkimizda">Hakkımızda</a>
-<section id="faaliyetler">
-
-<h2 class="section-title">Faaliyetlerimiz</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>🚁 İHA Sistemleri</h3>
-<p>Drone geliştirme ve uçuş eğitimleri.</p>
-</div>
-
-<div class="card">
-<h3>🏆 TEKNOFEST Takımları</h3>
-<p>Yarışmalar ve proje geliştirme.</p>
-</div>
-
-<div class="card">
-<h3>🎓 Teknik Eğitimler</h3>
-<p>Havacılık ve teknoloji eğitimleri.</p>
-</div>
-
-</div>
-
-</section>
-
-<section id="projeler">
-
-<h2 class="section-title">Projelerimiz</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>FPV Drone Projesi</h3>
-<p>Yüksek performanslı yarış dronu geliştirme.</p>
-</div>
-
-<div class="card">
-<h3>Otonom Kara Aracı</h3>
-<p>Sensör tabanlı araç sistemleri.</p>
-</div>
-
-<div class="card">
-<h3>Görüntü İşleme</h3>
-<p>Yapay zeka destekli analiz sistemleri.</p>
-</div>
-
-</div>
-
-</section
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="assets/itak-logo.jpeg" alt="İTAK İleri Teknoloji Araçları Kulübü" />
+          <span class="brand-text"><strong>İTAK</strong><small>İLERİ TEKNOLOJİ ARAÇLARI KULÜBÜ</small></span>
+        </a>
+        <p>İstanbul Nişantaşı Üniversitesi</p>
+        <p>© 2026 İTAK Kulübü</p>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Sayfanın başına dön">↑</button>
+    <script src="script.js"></script>
+  </body>
+</html>
